@@ -34,7 +34,7 @@ Before running this project, make sure you have:
 
 ```bash
 git clone https://github.com/mohitcode439/melodyPlayer.git
-cd melodyPlayer-main
+cd melodyPlayer
 ```
 
 ### 2. Install Dependencies
