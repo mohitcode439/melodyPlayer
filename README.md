@@ -33,7 +33,7 @@ Before running this project, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/mohitcode439/melodyPlayer.git
 cd melodyPlayer-main
 ```
 
