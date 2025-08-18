@@ -12,14 +12,14 @@
 ### 1. **Create a New Repository on GitHub**
 - Go to [github.com](https://github.com)
 - Click "New repository"
-- Name it: `melodyPlayer-main` (or your preferred name)
+- Name it: `melodyPlayer` (or your preferred name)
 - Make it **Public** (so evaluators can access it)
 - **Don't** initialize with README, .gitignore, or license (we already have these)
 - Click "Create repository"
 
 ### 2. **Add Remote Origin**
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/melodyPlayer-main.git
+git remote add origin https://github.com/YOUR_USERNAME/melodyPlayer.git
 ```
 *Replace `YOUR_USERNAME` with your actual GitHub username*
 
@@ -61,8 +61,8 @@ Once pushed to GitHub, your evaluator can:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/melodyPlayer-main.git
-   cd melodyPlayer-main
+   git clone https://github.com/YOUR_USERNAME/melodyPlayer.git
+   cd melodyPlayer
    ```
 
 2. **Install dependencies**

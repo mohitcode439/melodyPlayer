@@ -11,9 +11,9 @@ This project uses React 19 and some packages may show peer dependency warnings. 
 
 ### 1. Install Dependencies
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
-*Note: You may see some peer dependency warnings - this is expected and safe to ignore.*
+*This is the recommended method for React 19 compatibility.*
 
 ### 2. Start Development Server
 ```bash

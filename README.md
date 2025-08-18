@@ -40,6 +40,10 @@ cd melodyPlayer-main
 ### 2. Install Dependencies
 
 ```bash
+# Primary method (recommended for React 19 compatibility)
+npm install --legacy-peer-deps
+
+# Alternative method (if the above doesn't work)
 npm install
 ```
 
@@ -115,9 +119,11 @@ The application is fully responsive and works on:
 
 2. **Dependency installation issues**
    ```bash
-   # Clear npm cache
+   # Primary solution for React 19 compatibility
+   npm install --legacy-peer-deps
+   
+   # Alternative solutions
    npm cache clean --force
-   # Delete node_modules and reinstall
    rm -rf node_modules package-lock.json
    npm install
    ```

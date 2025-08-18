@@ -8,8 +8,8 @@ This is a **Melody Player** - a modern, responsive music player application buil
 ### 1. **Clone & Setup** (2 minutes)
 ```bash
 git clone <repository-url>
-cd melodyPlayer-main
-npm install
+cd melodyPlayer
+npm install --legacy-peer-deps
 ```
 
 ### 2. **Verify Installation** (30 seconds)
